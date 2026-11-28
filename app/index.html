@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Deals — Black Friday &amp; Cyber Monday 2026</title>
+<meta name="description" content="Checked Black Friday and Cyber Monday 2026 deals with sale price, usual price, discount and an honest verdict on each.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="mast">
+  <div class="mast-in">
+    <p class="kicker">Black Friday 27 Nov · Cyber Monday 30 Nov 2026</p>
+    <h1>Lantern <span>Deals</span></h1>
+    <p class="lede">Every price below was read at a named store or a deals source naming that store, then checked on <strong>28 Nov 2026</strong>. Each card shows the sale price, the usual price, the discount and an honest verdict on whether it is really a deal.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<section class="controls" aria-label="Search and filters">
+  <div class="controls-in">
+    <label class="search">Search deals
+      <input id="q" type="search" placeholder="Try OLED, AirPods, Dyson…" autocomplete="off">
+    </label>
+    <label>Category <select id="cat"></select></label>
+    <label>Store <select id="store"></select></label>
+    <label>Discount <select id="disc">
+      <option value="0">Any discount</option><option value="25">25% off or more</option>
+      <option value="40">40% off or more</option><option value="55">55% off or more</option>
+    </select></label>
+    <label>Verdict <select id="verd">
+      <option value="">Any verdict</option><option value="Deep cut">Deep cut</option>
+      <option value="Strong price">Strong price</option><option value="Solid sale">Solid sale</option>
+      <option value="Routine sale">Routine sale</option>
+    </select></label>
+    <label>Sort <select id="sort">
+      <option value="verdict">Best verdict first</option>
+      <option value="pct">Biggest discount %</option>
+      <option value="save">Biggest $ saving</option>
+      <option value="price">Lowest price</option>
+    </select></label>
+    <button id="clear" type="button">Clear</button>
+  </div>
+  <p class="count" id="count" role="status"></p>
+</section>
+
+<main>
+  <section class="compare" id="compare" aria-label="Same product, different stores"></section>
+  <section class="grid" id="grid" aria-label="Deals"></section>
+  <p class="empty" id="empty" hidden>No deals match those filters. Try clearing the search or lowering the discount.</p>
+</main>
+
+<footer>
+  <p><strong>How to read a verdict.</strong> “Deep cut” means 55% or more off the stated usual price, “Strong price” 35–54%, “Solid sale” 20–34%, and “Routine sale” under 20% — weighed against what the source itself said. A big percentage on an inflated “usual” price still gets called out in the note.</p>
+  <p>Prices checked 28 Nov 2026 from The Shortcut, FINCHANNEL / The FINANCIAL and TradingView / Benzinga roundups reporting each store's price. Prices and stock change fast this weekend — confirm on the store page before you pay.</p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+[
+  { "file": "1-finder.jpg", "path": "index.html", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-audio-filter.jpg", "path": "index.html?cat=Audio&disc=40&sort=pct", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "3-biggest-savings.jpg", "path": "index.html?sort=save", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "4-phone.jpg", "path": "index.html?cat=Gaming", "viewport": { "width": 390, "height": 844 } }
+]
